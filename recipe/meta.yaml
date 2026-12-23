@@ -3,7 +3,7 @@
 
 package:
   name: r-spatialwidget
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8dd7d0b263214983edb700358f0e7164616b90f48889ab0dc9b9ef76ef5a77dc
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
